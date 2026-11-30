@@ -80,7 +80,7 @@ services:
         condition: service_healthy
 
   zitadel-api:
-    image: ghcr.io/zitadel/zitadel:v4.20.6@sha256:169179455987c52d89c6c719bcd2871d6797e8a8df7c44396cd96d34eec56363
+    image: ghcr.io/zitadel/zitadel:v4.20.7@sha256:8afcc157c0b9ba233cfe73fbd10903f35cc89c7ba6c926cd3992696046167b0c
     restart: unless-stopped
     user: '0'
     command: start-from-init --masterkey "${ZITADEL_MASTERKEY:-MasterkeyNeedsToHave32Characters}"
@@ -136,7 +136,7 @@ services:
       - traefik.http.routers.zitadel-api.priority=100
 
   zitadel-login:
-    image: ghcr.io/zitadel/zitadel-login:v4.20.6@sha256:5f35f65e30011f23250c40cc80300eb0e15259c135b088639a60f35a600e7f5b
+    image: ghcr.io/zitadel/zitadel-login:v4.20.7@sha256:bd2e5dc03e638bd8c8185fe790da42208c5318b29534f4bc1a334dc258ce2f3d
     restart: unless-stopped
     user: '0'
     environment:
