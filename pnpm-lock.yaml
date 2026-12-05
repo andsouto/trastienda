@@ -305,8 +305,8 @@ importers:
         version: 1.4.7
     devDependencies:
       '@scalar/fastify-api-reference':
-        specifier: 1.84.0
-        version: 1.84.0
+        specifier: 1.86.1
+        version: 1.86.1
       '@testcontainers/postgresql':
         specifier: 12.2.2
         version: 12.2.2(bare-buffer@3.7.3)(supports-color@8.1.1)
@@ -2152,36 +2152,36 @@ packages:
   '@rolldown/pluginutils@1.1.1':
     resolution: {integrity: sha512-glFIJDvLNDtJhT9qrMFWLPbvS+skxgt4L0K8Ei2YtnhPysAJnsI7nyxSJxKj4ADeKX0OLjC4ntRkwpLOoS3rwA==}
 
-  '@scalar/client-side-rendering@0.4.24':
-    resolution: {integrity: sha512-Vn26TqGJpIXWEHezvw1+ZEboGsEPFK8rlVRvXJUDO0ykxJM30Lxa6OGxGVOx3vWzK0OZwS3KfBtlBVdz4bsDdw==}
+  '@scalar/client-side-rendering@0.4.27':
+    resolution: {integrity: sha512-S7a3n/Vqh28wDca1tyh4M9K/iSX2RBMWe5BXsx5fbOiNxyw5oUOkwAc6ZxCd2ksXeupUrKUZ1l+5DBmABfeiEQ==}
     engines: {node: '>=22'}
 
-  '@scalar/fastify-api-reference@1.84.0':
-    resolution: {integrity: sha512-59NmQEwXJk5z5YFTaIwDOmbpRrfHPLRikG/lkdtfUliMLHS0XkTwasivczddSyhYVHGe1PV0Nh91sGNeHWGXEQ==}
+  '@scalar/fastify-api-reference@1.86.1':
+    resolution: {integrity: sha512-76m5OZL94fKDDhz6nWMOfPqUf/HzHi9e90qLPcsc7j6S+h4qsG2fjSaUYvu0cbpRrMWasVPPtR21EhN5I2uKbA==}
     engines: {node: '>=22'}
 
   '@scalar/helpers@0.16.4':
     resolution: {integrity: sha512-9eILWzUcAkHEuYMMvijpSIy69t+Vkq+NudLB/7lgARFTWqXfQpIxW1L3VH7ogKyRie5+E4CNZ3PSvlw6IIfLGw==}
     engines: {node: '>=22'}
 
-  '@scalar/helpers@0.20.0':
-    resolution: {integrity: sha512-Qz8Pfe2SCbuM0M8ebj5P6kIsltnoa6U69tuiwW73QZYb2PRus902DcNf7SKgUAA+YRqw9TZewkLXLuIR6IcVYw==}
-    engines: {node: '>=22'}
-
   '@scalar/helpers@0.20.1':
     resolution: {integrity: sha512-5Tgfrn5+zqaa/AQy9qiys2s1wvvnGisAvF0eKpszjLnm9trtyUu4PXxlFfpdni8ACLIP+RsS2Gu898DNa93FdA==}
+    engines: {node: '>=22'}
+
+  '@scalar/helpers@0.21.0':
+    resolution: {integrity: sha512-nHjnvFOspXPRwxPh7lrykO2PhF1WrCtfPZa6dLqZt55+eIhfuFzacv3K/O1yLipvQ/vUbw0/2x2WXXoMDiCSDg==}
     engines: {node: '>=22'}
 
   '@scalar/json-magic@0.16.1':
     resolution: {integrity: sha512-yWQJUrkufUsShizF+rGKO4BoZ/ijMpnrgwRjtCA2cYqjxkQOYaQCd+WVF+b3ihmXE7amr768pLItFCx5UV/ObQ==}
     engines: {node: '>=22'}
 
-  '@scalar/json-magic@0.23.0':
-    resolution: {integrity: sha512-vdA09WY4/ZlUw+QuUt24Te25JsZMPki3TJWBso3xfJwkPTASupbzAsVDTip3GjiYPggV9t6v8fGrNJpq+Ro+Hw==}
-    engines: {node: '>=22.19.0'}
-
   '@scalar/json-magic@0.23.1':
     resolution: {integrity: sha512-2cPr8SJkCwq6wDQNYCHRDbWbh3q5aZ4ztg8ezLFSkAbY5CuElku3/og8i9zd2ypRWI3QRDcmIuX/RMPkHWJayQ==}
+    engines: {node: '>=22.19.0'}
+
+  '@scalar/json-magic@0.24.0':
+    resolution: {integrity: sha512-US6F3df23rb6Pla6npjhd9K3gI2/LyfGII5wzr8pFWZJwFbxamBkBSA+3AARxz1S7M395HSdLGsevA6M9sKcUw==}
     engines: {node: '>=22.19.0'}
 
   '@scalar/json-schema-validator@0.1.26':
@@ -2208,16 +2208,16 @@ packages:
     resolution: {integrity: sha512-pFZw2e4Ohf/VY3O15MSxsRAK4qO5LZrUfXZtMrdwXqnkAQGn/g43fxw6Htw7JBBJNQ9ol2uPnYf2f/rkWs0qSA==}
     engines: {node: '>=22'}
 
-  '@scalar/schemas@0.20.1':
-    resolution: {integrity: sha512-sR9xRf5N8uVkQGM8gMtnfLDR0QSIDpN+kDqFjWi+VoF33kqpjw1ByLAlWh+/QsXLk3cv+QvnsVYJ+YVt/T9V5g==}
-    engines: {node: '>=22'}
-
-  '@scalar/types@0.32.1':
-    resolution: {integrity: sha512-Js4bKZaaGAv04o9z/n+JDKgzIpi/7YWycTEr2dQsIorO8nicaVkdBl17dcQS+ZeaU/nqAzVOJm50QUb6a65IcQ==}
+  '@scalar/schemas@0.22.1':
+    resolution: {integrity: sha512-cbB/fNQuVMNEBStv8mo4SG24cBE/gw5IXZ+tK4McczHdZdPqKsRlwCt/ckRWZoerl9zfsGHH5yhst7S4CijUQQ==}
     engines: {node: '>=22'}
 
   '@scalar/types@0.33.0':
     resolution: {integrity: sha512-KpNe/hnNj4R188FYjRCjiV7bDim9x22QVOjwlimQG5A2fWhnyI5wsTO5Ako+zJrDFgX0lf5BpZzuYT7LnsK8HA==}
+    engines: {node: '>=22'}
+
+  '@scalar/types@0.34.1':
+    resolution: {integrity: sha512-bamoN6HE41k8Gv8JFBZCgCdkPbGs26Qt7AEtoZZvNLI2fD7DqqgAlOEe2fBMzMw5UEjNt13tnIeIJdbQKdgNdg==}
     engines: {node: '>=22'}
 
   '@scalar/validation@0.6.9':
@@ -6608,26 +6608,26 @@ snapshots:
 
   '@rolldown/pluginutils@1.1.1': {}
 
-  '@scalar/client-side-rendering@0.4.24':
+  '@scalar/client-side-rendering@0.4.27':
     dependencies:
-      '@scalar/helpers': 0.20.0
-      '@scalar/schemas': 0.20.1
-      '@scalar/types': 0.32.1
+      '@scalar/helpers': 0.21.0
+      '@scalar/schemas': 0.22.1
+      '@scalar/types': 0.34.1
       '@scalar/validation': 0.6.9
 
-  '@scalar/fastify-api-reference@1.84.0':
+  '@scalar/fastify-api-reference@1.86.1':
     dependencies:
-      '@scalar/client-side-rendering': 0.4.24
-      '@scalar/json-magic': 0.23.0
+      '@scalar/client-side-rendering': 0.4.27
+      '@scalar/json-magic': 0.24.0
       fastify-plugin: 6.0.1
       github-slugger: 2.0.0
       yaml: 2.9.1
 
   '@scalar/helpers@0.16.4': {}
 
-  '@scalar/helpers@0.20.0': {}
-
   '@scalar/helpers@0.20.1': {}
+
+  '@scalar/helpers@0.21.0': {}
 
   '@scalar/json-magic@0.16.1':
     dependencies:
@@ -6636,16 +6636,16 @@ snapshots:
       undici: 7.30.1
       yaml: 2.9.1
 
-  '@scalar/json-magic@0.23.0':
+  '@scalar/json-magic@0.23.1':
     dependencies:
-      '@scalar/helpers': 0.20.0
+      '@scalar/helpers': 0.20.1
       pathe: 2.0.3
       undici: 8.14.0
       yaml: 2.9.1
 
-  '@scalar/json-magic@0.23.1':
+  '@scalar/json-magic@0.24.0':
     dependencies:
-      '@scalar/helpers': 0.20.1
+      '@scalar/helpers': 0.21.0
       pathe: 2.0.3
       undici: 8.14.0
       yaml: 2.9.1
@@ -6685,22 +6685,22 @@ snapshots:
       '@scalar/types': 0.33.0
       yaml: 2.9.1
 
-  '@scalar/schemas@0.20.1':
+  '@scalar/schemas@0.22.1':
     dependencies:
-      '@scalar/helpers': 0.20.0
-      '@scalar/types': 0.32.1
+      '@scalar/helpers': 0.21.0
+      '@scalar/types': 0.34.1
       '@scalar/validation': 0.6.9
-
-  '@scalar/types@0.32.1':
-    dependencies:
-      '@scalar/helpers': 0.20.0
-      nanoid: 6.0.2
-      type-fest: 5.10.0
-      zod: 4.6.7
 
   '@scalar/types@0.33.0':
     dependencies:
       '@scalar/helpers': 0.20.1
+      nanoid: 6.0.2
+      type-fest: 5.10.0
+      zod: 4.6.7
+
+  '@scalar/types@0.34.1':
+    dependencies:
+      '@scalar/helpers': 0.21.0
       nanoid: 6.0.2
       type-fest: 5.10.0
       zod: 4.6.7
