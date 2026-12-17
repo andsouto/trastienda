@@ -2,7 +2,7 @@ name: trastienda
 
 services:
   postgres:
-    image: postgres:18-alpine@sha256:274016f9d7fc08c22eee9e3bee2d669672be5e1bce176346ba2d6f85e662ec25
+    image: postgres:18-alpine@sha256:5a7b763f3942d5a6fb42d1d966db8b86de69dfb6ebe7a95670231bc110622a9d
     restart: unless-stopped
     environment:
       POSTGRES_USER: ${POSTGRES_USER:-trastienda}
