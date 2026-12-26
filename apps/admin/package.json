@@ -33,7 +33,7 @@
     "@vitest/browser-playwright": "5.1.2",
     "angular-eslint": "22.9.0",
     "eslint": "10.17.0",
-    "orval": "8.51.0",
+    "orval": "8.55.0",
     "playwright": "1.66.1",
     "typescript": "6.0.3",
     "vitest": "5.1.2"
