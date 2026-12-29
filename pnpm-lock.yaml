@@ -308,8 +308,8 @@ importers:
         specifier: 1.84.0
         version: 1.84.0
       '@testcontainers/postgresql':
-        specifier: 12.2.3
-        version: 12.2.3(bare-buffer@3.7.4)(supports-color@8.1.1)
+        specifier: 12.2.4
+        version: 12.2.4(bare-buffer@3.7.4)(supports-color@8.1.1)
       '@types/node':
         specifier: 26.6.12
         version: 26.6.12
@@ -2240,8 +2240,8 @@ packages:
     peerDependencies:
       eslint: ^9.0.0 || ^10.0.0
 
-  '@testcontainers/postgresql@12.2.3':
-    resolution: {integrity: sha512-Tv1Vu9zK5oagQ9oszzS2qrsNsdmNvPoyVWGbe95U3bqw8aM+hRW86k9nn00JOQi2dZ/BjRC4NoFW774kLLWgWg==}
+  '@testcontainers/postgresql@12.2.4':
+    resolution: {integrity: sha512-EZSAxba3ATJxRI//al4Zh/lQl3C2zb24Z9xHC0hwylc6mNXKB6HJFem22yPJ2z6RRd5zC8GUydRk/C/oFIFLqA==}
 
   '@tybys/wasm-util@0.10.5':
     resolution: {integrity: sha512-dOGOPxlaNV+G046mZzN+9C0dAcQZeSKcXiVaM0TYy/LM4ttTmgSBDxYfovcYI8Em3+eAbiAYpvWLOv8+ZVRJKA==}
@@ -6611,7 +6611,7 @@ snapshots:
       estraverse: 5.3.0
       picomatch: 4.0.7
 
-  '@testcontainers/postgresql@12.2.3(bare-buffer@3.7.4)(supports-color@8.1.1)':
+  '@testcontainers/postgresql@12.2.4(bare-buffer@3.7.4)(supports-color@8.1.1)':
     dependencies:
       testcontainers: 12.2.4(bare-buffer@3.7.4)(supports-color@8.1.1)
     transitivePeerDependencies:
